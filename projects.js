@@ -40,7 +40,7 @@ window.LIUYU_PROJECTS = [
     href: "https://github.com/mufu520/pindou-android/releases/latest", action: "下载安卓版"
   },
   {
-    id: "give-my-card-back", category: "toys", title: "把我的卡还你给我",
+    id: "give-my-card-back", category: "toys", title: "把我的卡还给我",
     description: "五只鹅在食堂门口排队过安检，你能凭失主的照片和证词，找出叼走校园卡的那一只吗？",
     label: "网页小游戏", kind: "观察推理", image: "covers/give-my-card-back.webp",
     href: "https://mufu520.github.io/GiveMyCardBack/", action: "开始游戏"
