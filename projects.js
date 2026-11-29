@@ -22,6 +22,12 @@ window.LIUYU_PROJECTS = [
     href: "https://mufu520.github.io/ai_homework/#home", action: "查看第二次作业"
   },
   {
+    id: "license-plate", category: "course", title: "下一辆，请进！",
+    description: "在实拍照片上框出车牌，教 AI 找到下一辆车的车牌，再看它怎样逐字读出号码。",
+    label: "第三次作业", kind: "车牌识别", image: "covers/license-plate.webp",
+    href: "https://mufu520.github.io/LicensePlateRecognition/", action: "查看第三次作业"
+  },
+  {
     id: "count-money", category: "toys", title: "记账",
     description: "一款离线安卓账本，支持手动记账和本机账单截图识别，核对后即可按日、按月查看收支。",
     label: "安卓应用", kind: "生活工具", image: "covers/count-money.jpg",
